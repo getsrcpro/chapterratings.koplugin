@@ -10,7 +10,7 @@ Tested with Aleph 1.5.18 and KOReader 2026.07 (desktop build). Aleph is required
 
 **With [AppStore](https://github.com/omer-faruq/appstore.koplugin):** refresh the plugin list, find `chapterratings.koplugin` and tap **Install**.
 
-**By hand:** download `chapterratings.koplugin.zip` from Releases, unzip it and copy the `chapterratings.koplugin` folder into KOReader's `plugins` folder, next to `aleph.koplugin`.
+**By hand:** tap **Code > Download ZIP** on GitHub, unzip it, rename the folder to `chapterratings.koplugin` and copy it into KOReader's `plugins` folder, next to `aleph.koplugin`.
 
 Then restart KOReader. On Aleph's Home, hold any widget and tap **Add widget**. **Chapter ratings** is the first one under **New** and **Reading**.
 
