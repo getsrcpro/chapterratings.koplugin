@@ -13,6 +13,10 @@ local text, hstack, flex, icon = BoardUI.text, BoardUI.hstack, BoardUI.flex, Boa
 
 local Parts = {}
 
+-- The width of one star with the gap after it. Smaller sets the stars closer,
+-- but also makes each a smaller target for a finger.
+function Parts.cell() return px(30) end
+
 -- A plain ring, drawn like Aleph's other icons so it matches the stars.
 local RING = "chapterratings-ring"
 require("aleph_icon_data")[RING] = { { "circle", { cx = "12", cy = "12", r = "10" } } }

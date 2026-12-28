@@ -90,7 +90,7 @@ local function draw(ctx, w, h)
             kit.head(iw, with_title and (view.book.title or "Chapter ratings") or c.title, Parts.average(view, 13, star), { data = true }),
             flex(0),
             with_title and text(c.title, { s = 13, w = iw, data = true }) or false,
-            rater(c, math.min(iw, 6 * px(44)), math.min(px(40), room - (with_title and lh1(13) or 0))),
+            rater(c, math.min(iw, 6 * Parts.cell()), math.min(px(40), room - (with_title and lh1(13) or 0))),
         })
     end
 
@@ -131,11 +131,11 @@ local function draw(ctx, w, h)
             local c = view.chapters[i]
             items[#items + 1] = space(nil, gap)
             if wide then
-                local stars = rater(c, 6 * px(38), row_h, true)
+                local stars = rater(c, 6 * Parts.cell(), row_h, true)
                 local tw = iw - stars:getSize().w - px(10)
                 items[#items + 1] = hstack({ w = iw, h = row_h }, { text(c.title, { s = 14, b = c.current, w = tw, data = true }), space(px(10), 1), stars })
             else
-                items[#items + 1] = vstack({ w = iw, h = row_h }, { text(c.title, { s = 13, b = c.current, w = iw, data = true }), rater(c, math.min(iw, 6 * px(48)), px(40)) })
+                items[#items + 1] = vstack({ w = iw, h = row_h }, { text(c.title, { s = 13, b = c.current, w = iw, data = true }), rater(c, math.min(iw, 6 * Parts.cell()), px(40)) })
             end
         end
         items[#items + 1] = flex(0)

@@ -31,8 +31,8 @@ end
 
 -- Whether a row holds title and stars side by side, and how tall it is.
 local function shape(iw)
-    if iw >= px(430) then return { wide = true, row_h = px(48), rater_w = 6 * px(38), rater_h = px(48) } end
-    return { wide = false, row_h = px(70), rater_w = math.min(iw, 6 * px(48)), rater_h = px(42) }
+    if iw >= px(430) then return { wide = true, row_h = px(48), rater_w = 6 * Parts.cell(), rater_h = px(48) } end
+    return { wide = false, row_h = px(70), rater_w = math.min(iw, 6 * Parts.cell()), rater_h = px(42) }
 end
 
 local function chapterRow(row, iw, sh)
